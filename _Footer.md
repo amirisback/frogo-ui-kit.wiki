@@ -1,1 +1,1 @@
-Footer UI Kit
+Open source frogo-ui-kit - Copyright 2020 Muhammad Faisal Amir
