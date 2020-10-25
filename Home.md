@@ -7,3 +7,6 @@ Welcome to the frogo-ui-kit wiki!
 - Frogo colors
 - Frogo strings
 - Frogo styles
+
+# Docs
+You can find great documentation on Wiki page. Thanks !!!
