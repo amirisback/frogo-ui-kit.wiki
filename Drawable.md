@@ -1,5 +1,7 @@
 ## drawables
 
+![](https://github.com/amirisback/frogo-ui-kit/blob/master/docs/image/ss_drawables.png)
+
     frogo_container_empty_view.xml
     frogo_empty_view.xml
     frogo_bg_accent_4dp.xml
